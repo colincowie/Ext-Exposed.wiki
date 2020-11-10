@@ -2,6 +2,6 @@ Welcome to the Ext-Exposed wiki!
 
 ***
 Directory:
-* Set up and Usage 
-* Development tracking (task list and backlog)
+* [Setup and Usage](https://github.com/colincowie/Ext-Exposed/wiki/Setup-and-Usage)
+* [Development Tracking](https://github.com/colincowie/Ext-Exposed/wiki/Development-Tracking) (task list and backlog)
 
