@@ -1,11 +1,11 @@
 ##### Priority 
-1. [ ] Documentation 
-2. [ ] Bulk import of extension
-3. [ ] Commenting feautre
-4. [ ] Detection tagging and Yara
-5. [ ] Reputation system
-6. [ ] Related Extensions 
-7. [ ] Update User Info
+1. [ ] Detection tagging and Yara
+2. [ ] Commenting feature
+3. [ ] Reputation system
+4. [ ] Related Extensions 
+5. [ ] Bulk import of extension
+6. [ ] Update User Info
+7. [ ] Release Beta / Version 1.0
 ##### Dynamic analysis
 - [ ] Whitelist filtering
 - [ ] More details about request (size, ip, what else?)
