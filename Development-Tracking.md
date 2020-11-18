@@ -1,5 +1,5 @@
 ##### Priority 
-1. [ ] Detection tagging and Yara
+1. [ ] Detection tagging and Yara (Creating and storing done, still need to: add updating support and integrate into scans!)
 2. [ ] Commenting feature
 3. [ ] Reputation system
 4. [ ] Related Extensions 
