@@ -1,9 +1,9 @@
 ##### Priority 
-1. [ ] Detection tagging and Yara (Creating and storing done, still need to: add updating support and integrate into scans!)
-2. [ ] Commenting feature
-3. [ ] Reputation system
-4. [ ] Related Extensions 
-5. [ ] Bulk import of extension
+1. [ ] Yara enable toggle feature
+2. [ ] Bulk import of extension
+3. [ ] Commenting feature
+4. [ ] Reputation system
+5. [ ] Related Extensions 
 6. [ ] Update User Info
 7. [ ] Release Beta / Version 1.0
 ##### Dynamic analysis
@@ -32,6 +32,7 @@
 ***
 
 ##### Completed
+- [x] Detection tagging and Yara 
 - [x] JS Beautify for file viewer 
 - [x] Improve source view ui 
 - [x] Deploy alpha
