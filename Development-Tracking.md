@@ -1,8 +1,8 @@
 ##### Priority 
-1. [ ] Yara enable toggle feature
-2. [ ] Bulk import of extension
-3. [ ] Commenting feature
-4. [ ] Reputation system
+1. [ ] Bulk import of extension
+2. [ ] Improve scan in progress ui (open report control, scan_log status updates)
+3. [ ] Reputation system
+4. [ ] Commenting feature
 5. [ ] Related Extensions 
 6. [ ] Update User Info
 7. [ ] Release Beta / Version 1.0
@@ -32,6 +32,7 @@
 ***
 
 ##### Completed
+- [x] Yara enable toggle feature
 - [x] Detection tagging and Yara 
 - [x] JS Beautify for file viewer 
 - [x] Improve source view ui 
