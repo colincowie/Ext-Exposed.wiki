@@ -1,14 +1,17 @@
 ##### Priority 
-1. [ ] Bulk import of extension
-2. [ ] Improve scan in progress ui (open report control, scan_log status updates)
-3. [ ] Reputation system
-4. [ ] Commenting feature
-5. [ ] Related Extensions 
-6. [ ] Update User Info
-7. [ ] Release Beta / Version 1.0
+1. [ ] Request content viewing in front end (size, ip, content, reply, headers) 
+2. [ ] Urls filtering (colors for know good and know ads & analytics)
+3. [ ] Improve scan in progress ui (open report control, scan_log status updates)
+4. [ ] Bulk import of extension
+5. [ ] Reputation system
+6. [ ] Finish update user info feature 
+7. [ ] Dynamic playbooks (newtab, urls, create new in browser)
+8. [ ] Commenting feature
+9. [ ] Related Extensions 
+10. [ ] Release Beta / Version 1.0
 ##### Dynamic analysis
-- [ ] Whitelist filtering
-- [ ] More details about request (size, ip, what else?)
+- [ ] Urls filtering (colors for know good and know ads & analytics)
+- [ ] More details about request (size, ip, content, headers)
 - [ ] Proxy only extension network request
 ##### Static
 - [ ] Beautify for other file formats (html,css,json,xml) 
@@ -25,6 +28,8 @@
 - [ ] Tags
 ##### Backlog 
 - [ ] Dynamic scans sort by time in report view 
+- [ ] Override max time limit? (create new db table for user prefs)
+
 ##### Feature Ideas
 - [ ] Graph explore view 
 - [ ] Browser capture gif 
