@@ -12,9 +12,9 @@
 11. [ ] Related Extensions 
 12. [ ] Release Beta / Version 1.0
 ##### Dynamic analysis
-- [ ] Urls filtering (colors for know good and know ads & analytics)
-- [ ] More details about request (size, ip, content, headers)
-- [ ] Proxy only extension network request
+- [ ] View raw json content in dynamic report
+- [ ] Playbooks (newtab, urls, create new in browser)
+- [ ] Improve download feature
 ##### Static
 - [ ] Beautify for other file formats (html,css,json,xml) 
 ##### Front End
