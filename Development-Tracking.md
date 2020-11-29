@@ -1,14 +1,16 @@
 ##### Priority 
-1. [ ] Request content viewing in front end (size, ip, content, reply, headers) 
-2. [ ] Urls filtering (colors for know good and know ads & analytics)
-3. [ ] Improve scan in progress ui (open report control, scan_log status updates)
-4. [ ] Bulk import of extension
-5. [ ] Reputation system
-6. [ ] Finish update user info feature 
-7. [ ] Dynamic playbooks (newtab, urls, create new in browser)
-8. [ ] Commenting feature
-9. [ ] Related Extensions 
-10. [ ] Release Beta / Version 1.0
+1. [ ] Improve scan in progress ui (open report control, scan_log status updates)
+2. [ ] Bulk import of extension (api?)
+3. [ ] Retro hunt
+4. [ ] Threat Intel report (top domains, ips, ect.)
+5. [ ] Click to search like VT
+6. [ ] View raw json content in dynamic report
+7. [ ] Finish update user info feature 
+8. [ ] Dynamic playbooks (newtab, urls, create new in browser)
+9. [ ] Reputation system
+10. [ ] Commenting feature
+11. [ ] Related Extensions 
+12. [ ] Release Beta / Version 1.0
 ##### Dynamic analysis
 - [ ] Urls filtering (colors for know good and know ads & analytics)
 - [ ] More details about request (size, ip, content, headers)
@@ -17,15 +19,12 @@
 - [ ] Beautify for other file formats (html,css,json,xml) 
 ##### Front End
 - [ ] Real-time verbose frontend logging for scans
+##### Detection 
+- [ ] Retrohunting   
 #### Dev Ops 
 - [ ] Documentation
 - [ ] CI Testing
 - [ ] Docker Image
-##### Detection 
-- [ ] Yara scanning
-- [ ] Rule storage and editing 
-- [ ] Retrohunting   
-- [ ] Tags
 ##### Backlog 
 - [ ] Dynamic scans sort by time in report view 
 - [ ] Override max time limit? (create new db table for user prefs)
@@ -37,6 +36,7 @@
 ***
 
 ##### Completed
+- [x] Url filtering
 - [x] Yara enable toggle feature
 - [x] Detection tagging and Yara 
 - [x] JS Beautify for file viewer 
