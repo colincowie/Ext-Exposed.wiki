@@ -1,15 +1,15 @@
 ##### Priority 
-1. [ ] Improve scan in progress ui (open report control, scan_log status updates)
-2. [ ] Bulk import of extension (api?)
-3. [ ] Retro hunt
-4. [ ] Threat Intel report (top domains, ips, ect.)
-5. [ ] Click to search like VT
-6. [ ] View raw json content in dynamic report
-7. [ ] Finish update user info feature 
-8. [ ] Dynamic playbooks (newtab, urls, create new in browser)
-9. [ ] Reputation system
-10. [ ] Commenting feature
-11. [ ] Related Extensions 
+1. [ ] Bulk import of extension (api?)
+2. [ ] Retro hunt
+3. [ ] Threat Intel reporting (top domains, ips, ect.)
+4. [ ] Click to search like VT
+5. [ ] View raw json content in dynamic report
+6. [ ] Finish update user info feature 
+7. [ ] Dynamic playbooks (newtab, urls, create new in browser)
+8. [ ] Reputation system
+9. [ ] Commenting feature
+10. [ ] Related Extensions 
+11. [ ] Improve scan in progress ui control
 12. [ ] Release Beta / Version 1.0
 ##### Dynamic analysis
 - [ ] View raw json content in dynamic report
