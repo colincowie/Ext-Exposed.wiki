@@ -1,7 +1,7 @@
 ##### Priority 
-1. [ ] Bulk import of extension (in progress)
-2. [ ] Retro hunt (improve this area in ui)
+2. [ ] Improve retro hunt UI
 3. [ ] Threat Intel reporting (top domains, ips, ect.)
+4. [ ] CI for bulk import of extension (in progress)
 4. [ ] Click to search like VT
 5. [ ] View raw json content in dynamic report
 6. [ ] Finish update user info feature 
