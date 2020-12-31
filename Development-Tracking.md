@@ -1,17 +1,15 @@
 ##### Priority 
-1. [ ] Improve retro hunt UI
-2. [ ] Webstore status button
-3. [ ] Dynamic playbooks (newtab, urls, create new in browser)
-4. [ ] Threat intel reporting (top domains, ips, ect.)
+1. [ ] Webstore status button
+2. [ ] Dynamic playbooks (newtab, urls, create new in browser)
+3. [ ] Threat intel reporting (top domains, ips, ect.)
 4. [ ] CI for bulk import of extension
-4. [ ] Click to search like VT
-5. [ ] View raw json content in dynamic report
+5. [ ] Click to search like VT
 6. [ ] Finish update user info feature 
-8. [ ] Reputation system
-9. [ ] Commenting feature
-10. [ ] Related Extensions 
-11. [ ] Improve scan in progress ui control
-12. [ ] Release Beta / Version 1.0
+7. [ ] Commenting feature
+8. [ ] Related Extensions 
+9. [ ] Improve scan in progress ui control
+10. [ ] Release Beta / Version 1.0
+11. [ ] Reputation system
 ##### Dynamic analysis
 - [ ] View raw json content in dynamic report
 - [ ] Playbooks (newtab, urls, create new in browser)
@@ -37,6 +35,7 @@
 ***
 
 ##### Completed
+- [x] View raw json content in dynamic report
 - [x] Url filtering
 - [x] Yara enable toggle feature
 - [x] Detection tagging and Yara 
