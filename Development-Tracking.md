@@ -1,11 +1,12 @@
 ##### Priority 
-2. [ ] Improve retro hunt UI
-3. [ ] Threat Intel reporting (top domains, ips, ect.)
-4. [ ] CI for bulk import of extension (in progress)
+1. [ ] Improve retro hunt UI
+2. [ ] Webstore status button
+3. [ ] Dynamic playbooks (newtab, urls, create new in browser)
+4. [ ] Threat intel reporting (top domains, ips, ect.)
+4. [ ] CI for bulk import of extension
 4. [ ] Click to search like VT
 5. [ ] View raw json content in dynamic report
 6. [ ] Finish update user info feature 
-7. [ ] Dynamic playbooks (newtab, urls, create new in browser)
 8. [ ] Reputation system
 9. [ ] Commenting feature
 10. [ ] Related Extensions 
