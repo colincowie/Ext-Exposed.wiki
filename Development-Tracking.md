@@ -1,7 +1,7 @@
 ##### Priority 
 1. [ ] Webstore status button
-2. [ ] Dynamic playbooks (newtab, urls, create new in browser)
-3. [ ] Threat intel reporting (top domains, ips, ect.)
+2. [ ] Threat intel reporting (top domains, ips, ect.)
+3. [ ] Dynamic playbooks (newtab, urls, create new in browser)
 4. [ ] CI for bulk import of extension
 5. [ ] Click to search like VT
 6. [ ] Finish update user info feature 
