@@ -1,15 +1,14 @@
-##### Priority 
-1. [ ] Webstore status button
-2. [ ] Threat intel reporting (top domains, ips, ect.)
-3. [ ] Dynamic playbooks (newtab, urls, create new in browser)
-4. [ ] CI for bulk import of extension
-5. [ ] Click to search like VT
-6. [ ] Finish update user info feature 
-7. [ ] Commenting feature
-8. [ ] Related Extensions 
-9. [ ] Improve scan in progress ui control
-10. [ ] Release Beta / Version 1.0
-11. [ ] Reputation system
+##### Priority [Goal - 2/15]
+1. [ ] Threat intel reporting (top domains, ips, ect)
+2. [ ] Dynamic playbooks (newtab, urls, create new in browser)
+3. [ ] CI for bulk import of extension
+4. [ ] Click to search like VT
+5. [ ] Finish update user info feature 
+6. [ ] Commenting feature
+7. [ ] Related Extensions 
+8. [ ] Improve scan in progress ui control
+9. [ ] Release Beta / Version 1.0
+10. [ ] Reputation system
 ##### Dynamic analysis
 - [ ] View raw json content in dynamic report
 - [ ] Playbooks (newtab, urls, create new in browser)
