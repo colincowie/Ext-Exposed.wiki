@@ -15,7 +15,7 @@
 9. [ ] Dashboard and improved UI 
 10. [ ] Release Beta / Version 1.0
 11. [ ] Reputation system
-    - 
+
 ##### Dynamic analysis
 - [ ] View raw json content in dynamic report
 - [ ] Playbooks (newtab, urls, create new in browser)
