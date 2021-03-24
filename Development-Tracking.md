@@ -1,11 +1,10 @@
 ##### Priority
-1. [ ] Code Clean up! 
 
-1. [ ] Threat intel reporting (top domains, ips, ect)
 2. [ ] Fix Searching for IOCs (search tag systems?)
     - Improve ES storage for data (major) 
-4. [ ] Dynamic playbooks (newtab, urls, create new in browser)
-3. [ ] CI for bulk import of extension with stats? 
+1. [ ] Threat intel reporting (top domains, ips, ect)
+3. [ ] Dynamic playbooks (newtab, urls, create new in browser)
+4. [ ] CI for bulk import of extension with stats? 
     - Run Daily? 
 4. [ ] Click to search like VT
 5. [ ] Finish update user info feature 
