@@ -2,17 +2,20 @@
 1. [ ] Code Clean up! 
 
 1. [ ] Threat intel reporting (top domains, ips, ect)
-2. [ ] Dynamic playbooks (newtab, urls, create new in browser)
-   - Improve ES storage for data (major) 
+2. [ ] Fix Searching for IOCs (search tag systems?)
+    - Improve ES storage for data (major) 
+4. [ ] Dynamic playbooks (newtab, urls, create new in browser)
 3. [ ] CI for bulk import of extension with stats? 
-   - Run Daily? 
+    - Run Daily? 
 4. [ ] Click to search like VT
 5. [ ] Finish update user info feature 
 6. [ ] Commenting feature
 7. [ ] Related Extensions 
 8. [ ] Improve scan in progress ui control
-9. [ ] Release Beta / Version 1.0
-10. [ ] Reputation system
+9. [ ] Dashboard and improved UI 
+10. [ ] Release Beta / Version 1.0
+11. [ ] Reputation system
+    - 
 ##### Dynamic analysis
 - [ ] View raw json content in dynamic report
 - [ ] Playbooks (newtab, urls, create new in browser)
