@@ -1,7 +1,11 @@
-##### Priority [Goal - 2/15]
+##### Priority
+1. [ ] Code Clean up! 
+
 1. [ ] Threat intel reporting (top domains, ips, ect)
 2. [ ] Dynamic playbooks (newtab, urls, create new in browser)
-3. [ ] CI for bulk import of extension
+   - Improve ES storage for data (major) 
+3. [ ] CI for bulk import of extension with stats? 
+   - Run Daily? 
 4. [ ] Click to search like VT
 5. [ ] Finish update user info feature 
 6. [ ] Commenting feature
