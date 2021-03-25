@@ -2,6 +2,7 @@
 
 2. [ ] Fix Searching for IOCs (search tag systems?)
     - Improve ES storage for data (major) 
+            - Add data to Indicator db class before saving scan reports to ?
 1. [ ] Threat intel reporting (top domains, ips, ect)
 3. [ ] Dynamic playbooks (newtab, urls, create new in browser)
 4. [ ] CI for bulk import of extension with stats? 
